@@ -1,7 +1,7 @@
 export const PRICING = {
     packages: {
-        standard: { label: '스탠다드', price: 300000 },
-        premium: { label: '프리미엄', price: 350000 },
+        standard: { label: '스탠다드', price: 350000 },
+        premium: { label: '프리미엄', price: 400000 },
     },
     options: {
         none: { label: '선택 안함', price: 0 },
